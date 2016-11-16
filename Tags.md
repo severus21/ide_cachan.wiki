@@ -3,7 +3,7 @@
 ## Tags for caml
 
 ### Body
-This tag concerns all the set which can possibly have an implementation. The value of body is exactly the text displayed in the main text zone of the element.
+This tag concerns all the set which can possibly have an implementation. The value of ''body'' is exactly the text displayed in the main text zone of the element.
 
 ### Open
 * The first openings of a module are put in the body section of the module.
